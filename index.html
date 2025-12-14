@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Beranda | Peta Kecamatan Purwokerto Utara</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body{
+      margin:0;
+      font-family:Segoe UI, Arial;
+      background:#f4f6f9;
+    }
+
+    header{
+      background:#0f4c81;
+      color:#fff;
+      padding:20px;
+    }
+
+    header h2{
+      margin:0;
+    }
+
+    nav{
+      margin-top:10px;
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+    }
+
+    nav a{
+      color:#fff;
+      text-decoration:none;
+      font-weight:500;
+      padding:6px 10px;
+      border-radius:6px;
+    }
+
+    nav a:hover{
+      background:rgba(255,255,255,.2);
+    }
+
+    .container{
+      padding:20px;
+    }
+
+    .card{
+      background:#fff;
+      padding:25px;
+      border-radius:14px;
+      box-shadow:0 8px 16px rgba(0,0,0,.08);
+    }
+
+    .judul-beranda{
+      text-align:center;
+      font-size:32px;
+      font-weight:700;
+      margin-bottom:15px;
+      color:#0f4c81;
+    }
+
+    .hero img{
+      width:100%;
+      height:380px;
+      object-fit:cover;
+      border-radius:16px;
+      box-shadow:0 10px 24px rgba(0,0,0,.15);
+    }
+
+    .news-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:20px;
+      margin-top:15px;
+    }
+
+    .news-item img{
+      width:100%;
+      height:160px;
+      object-fit:cover;
+      border-radius:12px;
+    }
+
+    .news-item p{
+      margin-top:10px;
+      font-weight:600;
+      text-align:center;
+    }
+
+    footer{
+      margin-top:30px;
+      background:#0f4c81;
+      color:#fff;
+      text-align:center;
+      padding:15px;
+      font-size:14px;
+    }
+
+    /* RESPONSIVE HP */
+    @media(max-width:768px){
+      .judul-beranda{font-size:24px}
+      .hero img{height:220px}
+      .card{padding:18px}
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h2>Peta Kecamatan Purwokerto Utara</h2>
+  <nav>
+    <a href="index.html">Beranda</a>
+    <a href="peta-kecamatan.html">Peta Kecamatan</a>
+    <a href="peta-sumampir.html">Peta Desa Sumampir</a>
+    <a href="tentang.html">Tentang Saya</a>
+  </nav>
+</header>
+
+<div class="container">
+  <div class="card">
+
+    <h3 class="judul-beranda">Purwokerto Utara</h3>
+
+    <div class="hero">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeXxL67rIaO8Rg7kbuhbW3ioPzTT2qaWy_Jg&s"
+           alt="Pemandangan Purwokerto Utara">
+    </div>
+
+    <p>
+      <b>Purwokerto Utara</b> merupakan salah satu kecamatan yang berada di wilayah
+      Kabupaten Banyumas, Provinsi Jawa Tengah. Kecamatan ini memiliki peran strategis
+      dalam mendukung aktivitas pemerintahan, pendidikan, permukiman, serta pelayanan
+      publik. Letaknya yang berdekatan dengan pusat kota menjadikan wilayah ini
+      berkembang pesat dari sisi infrastruktur dan kependudukan.
+    </p>
+
+    <h4>Berita Terkini</h4>
+    <div class="news-grid">
+      <div class="news-item">
+        <img src="https://jatengprov.go.id/wp-content/uploads/2025/12/IMG-20251213-WA0005.jpg">
+        <p>Berdedikasi dan Menginspirasi, 33 ASN Raih Abdi Nagari Award</p>
+      </div>
+      <div class="news-item">
+        <img src="https://jatengprov.go.id/wp-content/uploads/2025/12/IMG-20251212-WA0125.jpg">
+        <p>Upaya Kolaboratif Ahmad Luthfi Tentang Investasi</p>
+      </div>
+      <div class="news-item">
+        <img src="https://jatengprov.go.id/wp-content/uploads/2025/12/IMG-20251213-WA0086-scaled.jpg">
+        <p>Pemerataan Dokter Gigi dan Mulut di Jawa Tengah</p>
+      </div>
+    </div>
+
+    <p style="margin-top:20px">
+      📧 Email: diskominfo@prov.go.id<br>
+      ☎️ Telp: (024) 1234567
+    </p>
+
+  </div>
+</div>
+
+<footer>
+  © 2025 – Universitas Amikom Purwokerto | Provinsi Jawa Tengah
+</footer>
+
+</body>
+</html>
